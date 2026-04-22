@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply m-0 min-h-screen text-slate-100 antialiased;
+    background:
+      radial-gradient(1200px 700px at 12% 10%, rgba(124, 92, 255, 0.22), transparent 60%),
+      radial-gradient(1000px 700px at 82% 14%, rgba(34, 211, 238, 0.14), transparent 60%),
+      radial-gradient(1100px 760px at 30% 90%, rgba(53, 243, 166, 0.10), transparent 60%),
+      linear-gradient(180deg, #050613, #090a18);
+  }
+}
